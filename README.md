@@ -1,7 +1,9 @@
 # ShopAdmin — Shopify-Style Admin Dashboard
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000?style=flat-square&logo=vercel)](https://your-demo.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/your-username/shopify-admin-dashboard)
+> 🚀 **[Live Demo](https://shopify-admin-dashboard-gray.vercel.app)** · 📦 **[Source Code](https://github.com/ayesha876/shopify-admin-dashboard)**
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000?style=flat-square&logo=vercel)](https://shopify-admin-dashboard-gray.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/ayesha876/shopify-admin-dashboard)
 
 ---
 
@@ -43,7 +45,7 @@ The **orders** and **customers** pages show the core data tables with proper sta
 ## Getting started
 
 ```bash
-git clone https://github.com/your-username/shopify-admin-dashboard.git
+git clone https://github.com/ayesha876/shopify-admin-dashboard.git
 cd shopify-admin-dashboard
 npm install
 cp .env.example .env.local
